@@ -1,5 +1,5 @@
 <!-- mcp-name: io.github.zhouxiaoka/autoclip-mcp -->
-
+https://youtu.be/02aSkbg2isA?si=V0OG5gvETjEziaS8
 <div align="center">
 
 <img src="src-tauri/icons/128x128.png" alt="AutoClip" width="76" height="76">
